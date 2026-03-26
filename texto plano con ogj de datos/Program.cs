@@ -10,6 +10,11 @@ namespace texto_plano_con_obj_de_datos
 {
     internal class Program
     {
+        /// <summary>
+        /// ARD 26032026 
+        /// Se creó la clase principal para manejar una lista de carros, permitir agregar, eliminar registros y guardar la información en un archivo de texto mediante un menú
+        /// </summary>
+        /// <param name="args"></param>
         static void Main(string[] args)
         {
             List<Carro> carros = new List<Carro>();

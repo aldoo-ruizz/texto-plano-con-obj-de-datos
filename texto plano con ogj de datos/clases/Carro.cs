@@ -7,6 +7,10 @@ using System.Threading.Tasks;
 
 namespace texto_plano_con_ogj_de_datos.clases
 {
+    /// <summary>
+    /// ARD 26042026
+    /// se creó la clase Carro para almacenar los datos de cada vehículo y convertirlos en texto para guardarlos en archivo.
+    /// </summary>
     internal class Carro
     {
         public int Id { get; set; }
